@@ -9,7 +9,7 @@ A Laravel web application to manage classes, talks and events at the IIUM Gombak
 | 1 | Member 1 | 2xxxxxx |
 | 2 | Member 2 | 2xxxxxx |
 | 3 | Member 3 | 2xxxxxx |
-| 4 | Member 4 | 2xxxxxx |
+
 
 ## 2. Project Title
 
@@ -207,7 +207,4 @@ Add your images to an `images` folder in this repository.
 ## 10. References
 
 1. Laravel. (n.d.). *Laravel Documentation*. https://laravel.com/docs
-2. Laravel. (n.d.). *Eloquent: Getting Started*. https://laravel.com/docs/eloquent
-3. Laravel. (n.d.). *Blade Templates*. https://laravel.com/docs/blade
-4. Mermaid. (n.d.). *Mermaid Documentation*. https://mermaid.js.org
-5. Class handouts, course name and code.
+2. Mermaid. (n.d.). *Mermaid Documentation*. https://mermaid.live
