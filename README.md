@@ -181,7 +181,6 @@ sequenceDiagram
 
 ## 8. Mock-up
 
-Add your images to an `images` folder in this repository.
 
 | Page | Image | What the page shows |
 |------|-------|---------------------|
