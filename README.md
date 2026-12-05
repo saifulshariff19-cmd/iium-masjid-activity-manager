@@ -7,8 +7,8 @@ A Laravel web application to manage classes, talks and events at the IIUM Gombak
 | No | Name | Matric No |
 |----|------|-----------|
 | 1 | SAIFUL SHARIFF BIN RUMHI | 2325009 |
-| 2 |  AHMAD ZAKWAN BIN ZULKEPLI | 2317599 |
-| 3 | AHSAN KHANDAKER MD ALI	| 2420355 |
+| 2 | name  | no matrics |
+| 3 | name	| no matrics |
 
 
 ## 2. Project Title
